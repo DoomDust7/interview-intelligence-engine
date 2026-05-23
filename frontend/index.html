@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interview Intelligence Engine</title>
+  <link rel="stylesheet" href="/static/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <span class="logo">Interview Intelligence Engine</span>
+    <span id="health-badge" class="badge badge-loading">checking...</span>
+  </div>
+</header>
+
+<main>
+  <!-- LEFT: Transcript browser -->
+  <aside id="sidebar">
+    <h2>Transcripts</h2>
+    <div id="transcript-list"></div>
+  </aside>
+
+  <!-- CENTER: Search + results -->
+  <section id="center">
+    <div class="search-bar">
+      <input id="search-input" type="text" placeholder='Try "onboarding problems" or "pricing confusion"' autocomplete="off" />
+      <button id="search-btn">Search</button>
+    </div>
+    <div id="search-meta"></div>
+    <div id="results-list"></div>
+
+    <!-- Upload zone -->
+    <div id="upload-zone">
+      <h3>Add a transcript</h3>
+      <input id="upload-title" type="text" placeholder="Study title" />
+      <div class="upload-row">
+        <input id="upload-role" type="text" placeholder="Participant role" />
+        <input id="upload-size" type="text" placeholder="Company size" />
+      </div>
+      <textarea id="upload-text" placeholder="Paste transcript text here (paragraphs separated by blank lines)..."></textarea>
+      <button id="upload-btn">Upload & Index</button>
+      <span id="upload-status"></span>
+    </div>
+  </section>
+
+  <!-- RIGHT: Insights panel -->
+  <section id="insights-panel">
+    <h2>Generate Insights</h2>
+    <div id="context-tray">
+      <p class="tray-hint">Check quotes below to add them to your context.</p>
+    </div>
+    <input id="insight-query" type="text" placeholder="Research question..." />
+    <button id="generate-btn" disabled>Generate Insights</button>
+    <button id="copy-btn" style="display:none">Copy</button>
+    <div id="insights-output"></div>
+  </section>
+</main>
+
+<!-- Transcript modal -->
+<div id="modal-overlay" class="hidden">
+  <div id="modal">
+    <button id="modal-close">✕</button>
+    <div id="modal-content"></div>
+  </div>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

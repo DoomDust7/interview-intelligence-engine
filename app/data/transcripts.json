@@ -1,0 +1,442 @@
+[
+  {
+    "id": "t001",
+    "title": "Onboarding Experience — Mid-Market SaaS Buyer",
+    "participant": {
+      "role": "VP of Product",
+      "company_size": "200-500 employees",
+      "industry": "FinTech",
+      "tenure_months": 8
+    },
+    "conducted_by": "Sarah Chen",
+    "date": "2024-11-14",
+    "duration_minutes": 42,
+    "tags": ["onboarding", "integrations", "time-to-value"],
+    "turns": [
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:00:45",
+        "text": "Thanks for making time today. I'd love to start broad — can you walk me through your first few weeks using the platform?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:00:55",
+        "text": "Sure. Honestly, the first week was rough. The setup documentation was outdated — we spent almost three days trying to get the Salesforce connector working before someone on your support team told us there was a known bug that hadn't been patched. That was a frustrating start when you've just paid a non-trivial contract."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:01:42",
+        "text": "That sounds really frustrating. What did recovery look like?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:01:48",
+        "text": "Your CSM was good once we got her on the phone. She walked us through a workaround and scheduled a screen-share the next morning. But the issue is that the documentation hadn't been updated in nine months. I found that out when I started digging into the changelog. You can't have docs lag that far behind the product."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:02:30",
+        "text": "Fair point. Once you got past the connector issue, how did onboarding progress?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:02:38",
+        "text": "Better. The templated study setups helped a lot. We were running our first moderated session by week two, which was faster than I expected. The screener builder was intuitive enough that my research team didn't need hand-holding. That part genuinely impressed me."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:03:15",
+        "text": "What did the research team think overall?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:03:21",
+        "text": "My lead researcher was skeptical at first — she'd built a lot of muscle memory around Dovetail — but within a month she was the one advocating for us to migrate all our historical data over. The tagging system clicked for her. She said it felt less like filing and more like thinking. I thought that was a good sign."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:04:05",
+        "text": "What's been the biggest pain point since then?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:04:12",
+        "text": "Scheduling. The participant scheduler is clunky for cross-timezone studies. We do a lot of work with European customers, and when a session involves someone in Berlin and someone in Austin, the calendar conflicts are not handled gracefully. I've had two sessions fail to launch because the system didn't account for DST transitions correctly. That's a bug, not a feature request."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:05:00",
+        "text": "Noted. How are you using the platform now versus when you started?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:05:08",
+        "text": "We've expanded to five active studies running concurrently. We use it for moderated interviews, unmoderated concept tests, and we've started feeding session recordings into the AI summary feature. That summary feature has been a genuine time-saver — my team used to spend two hours per session writing notes. Now it's a fifteen-minute review. That's real ROI I can point to."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:05:55",
+        "text": "What would make you advocate for renewing this contract internally?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:06:03",
+        "text": "Fix the scheduler and get the docs current. Those are the two things that would make this a slam-dunk renewal. Right now I have to do a mental accounting exercise where I weigh the time savings on synthesis against the pain points in setup. If you close those gaps, the ROI story tells itself and I stop second-guessing the renewal."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:06:55",
+        "text": "If you were advising someone just starting with the platform, what would you tell them?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:07:02",
+        "text": "Three things: get your CSM on a weekly cadence for the first month, don't trust the docs — verify with support — and get your research team running a real study in week one even if it's small. Nothing builds confidence like shipping something. The platform is genuinely good. It just doesn't present itself as well as it is."
+      }
+    ]
+  },
+  {
+    "id": "t002",
+    "title": "Pricing, ROI & Stakeholder Buy-In",
+    "participant": {
+      "role": "Head of Research",
+      "company_size": "50-200 employees",
+      "industry": "E-commerce",
+      "tenure_months": 14
+    },
+    "conducted_by": "Marcus Webb",
+    "date": "2024-10-22",
+    "duration_minutes": 38,
+    "tags": ["pricing", "roi", "stakeholder-management", "champion"],
+    "turns": [
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:00:40",
+        "text": "Tell me about the buying process — how did you end up choosing this platform?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:00:48",
+        "text": "I was the champion, but I wasn't the economic buyer. My CFO was. And she has a very low tolerance for software that can't show a clear productivity line. So I had to build an ROI case from scratch before I could even get her in a demo. That process took about six weeks."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:01:30",
+        "text": "What did that ROI case look like?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:01:37",
+        "text": "I tracked every hour my team spent on recruiting, scheduling, note-taking, and synthesis for a month before the trial. Then I ran a two-week trial and measured the same activities. The synthesis time dropped by sixty percent. Recruiting — because of the participant panel — dropped from twelve hours a week to three. That math worked out to about 1.4 researcher-months per year saved. When I put that number in front of my CFO with a fully-loaded cost, the contract looked cheap."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:02:45",
+        "text": "Did anything in the buying process almost derail you?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:02:52",
+        "text": "The pricing page. It's confusing. There are three tiers, they differ on 'seats' and 'responses' and 'AI credits', and I spent an hour on a call with your sales team just trying to understand which tier we needed. I'm not someone who gets confused by SaaS pricing — I've bought a lot of software — but I genuinely didn't know what 'AI credits' meant in practical terms. How many interviews is that? What happens when I run out?"
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:03:50",
+        "text": "How was that resolved?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:03:56",
+        "text": "Your AE was patient and ran through examples with me. But I think most people would just drop off at that point. You're asking buyers to do mental math during a high-stakes procurement decision. That's friction you could eliminate with better copy. Even a 'this tier is right for a team of 3-5 researchers running 15 studies per quarter' framing would help."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:04:45",
+        "text": "Once you were using the platform, what surprised you — positively or negatively?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:04:52",
+        "text": "Positively: the insight tagging across multiple studies is better than I expected. I can surface patterns across a year of interviews in about ten minutes. That used to take days. Negatively: the participant panel quality is inconsistent. About one in five participants clearly didn't read the screener. They just clicked through. That wastes a session slot, and at my volume that adds up."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:05:45",
+        "text": "How do you measure the value you're getting?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:05:52",
+        "text": "I track insight-to-decision ratio. Meaning: for every ten insights my team produces, how many lead to a product decision within sixty days? Before the platform it was about two in ten. Now it's closer to five in ten. My hypothesis is that the tagging and cross-study synthesis is surfacing things that would have gotten buried in a Notion doc. The platform makes insights more findable, which makes them more actionable."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:06:55",
+        "text": "What would make you recommend this to a peer?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:07:03",
+        "text": "I already do. But I always caveat it with: build your ROI case before you go to procurement, and budget for the first month being slow while your team learns the system. The platform rewards investment. If you treat it like a drag-and-drop tool you'll be disappointed. If you treat it like infrastructure, it pays off."
+      }
+    ]
+  },
+  {
+    "id": "t003",
+    "title": "Enterprise Security Review & GDPR Compliance",
+    "participant": {
+      "role": "CISO",
+      "company_size": "1000+ employees",
+      "industry": "Healthcare",
+      "tenure_months": 5
+    },
+    "conducted_by": "Sarah Chen",
+    "date": "2024-12-03",
+    "duration_minutes": 45,
+    "tags": ["security", "gdpr", "enterprise", "compliance", "data-residency"],
+    "turns": [
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:00:50",
+        "text": "Thank you for your time. I'd love to start by understanding your security review process when evaluating software like this."
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:00:58",
+        "text": "Our process is thorough. For any SaaS that touches participant data — which this does — we require a full security questionnaire, SOC 2 Type II, a data processing agreement, and a review of subprocessors. Most vendors can provide the first three within a week. The subprocessor review is where things slow down. We had three unresolved questions about your AI subprocessors that took six weeks to answer."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:01:55",
+        "text": "What were those questions?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:02:02",
+        "text": "First: when participant recordings are processed by the AI transcription service, does that data leave your infrastructure to a third party, and if so, which one? Second: what is the data retention policy for AI model training — are participant responses used to improve your models? Third: can we specify EU data residency for our European participants? Those are not edge-case questions. Every healthcare enterprise will ask them."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:02:55",
+        "text": "Were you satisfied with the answers you eventually received?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:03:02",
+        "text": "Partially. The transcription subprocessor question was answered clearly — you use a specific vendor and they're in your DPA. The training data question was also clear: opt-out by default, which I appreciate. But the data residency answer was 'not currently supported but on the roadmap'. For our European studies we're still manually redacting PII before uploading. That's a workaround, not a solution."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:04:00",
+        "text": "How did this affect your decision to proceed?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:04:07",
+        "text": "We proceeded with a scoped deployment — US studies only, no PHI in recordings. The business value was strong enough that our research team pushed hard for it. But I had to carve out a compliance exception that expires in twelve months. If EU data residency isn't available by renewal, I'll block the contract. That's not a threat, it's just a compliance constraint."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:05:00",
+        "text": "What would ideal security documentation look like to you?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:05:07",
+        "text": "A dedicated trust page with: current SOC 2 report, list of all subprocessors with their roles, clear data flow diagram showing where participant data goes at each step, and a data residency matrix by region. Salesforce has this. Workday has this. It shouldn't be a six-week process to extract this information via email threads. Enterprise buyers will not tolerate that, and enterprise deals will stall in security review if you don't have it ready."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:06:10",
+        "text": "Has there been anything about the platform's security posture that surprised you positively?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:06:17",
+        "text": "The audit log is better than I expected for a company of your size. I can see exactly who accessed which studies, when, and from what IP range. That satisfies our internal access control requirements without us having to build a workaround. And the SSO implementation was clean — we had it connected to our Okta tenant in under an hour. When security features are that well-implemented, I assume the underlying posture is serious."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:07:15",
+        "text": "What's your advice for other CISOs evaluating this platform?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:07:22",
+        "text": "Request the security package upfront — don't wait for your vendor to offer it. Ask specifically about AI subprocessors and training data opt-out. And get EU data residency in writing on the roadmap with a timeline if it matters to you. The platform itself is solid from a security standpoint. It's the documentation and proactive disclosure that needs work, not the underlying posture."
+      }
+    ]
+  },
+  {
+    "id": "t004",
+    "title": "Power User Workflows & API Usage",
+    "participant": {
+      "role": "Senior UX Researcher",
+      "company_size": "50-200 employees",
+      "industry": "Consulting",
+      "tenure_months": 18
+    },
+    "conducted_by": "Marcus Webb",
+    "date": "2024-09-17",
+    "duration_minutes": 50,
+    "tags": ["power-user", "api", "integrations", "workflow", "feature-discovery"],
+    "turns": [
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:00:42",
+        "text": "You've been using the platform longer than most of our interviewees. I'd love to understand how your usage has evolved."
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:00:51",
+        "text": "My usage has gotten significantly more programmatic over time. I started as a basic user — running sessions, tagging clips, sharing reports. Now I'm using the API for maybe forty percent of my workflow. I write Python scripts to pull tagged excerpts into a custom analysis layer, push screener responses into our CRM, and auto-generate first-draft research briefs that my team then edits. The API is what's made this a platform rather than a tool."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:01:45",
+        "text": "What drove you to start using the API?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:01:52",
+        "text": "Honestly, frustration with the UI for bulk operations. When you have forty studies with two hundred tagged excerpts each, doing anything at scale through the interface is painful. I found the API documentation and it was actually pretty good. But I had to discover it on my own — there was no in-app prompt saying 'for power users, check out our API.' I found it via a community forum post."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:02:45",
+        "text": "What's the most valuable thing you've built with the API?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:02:52",
+        "text": "A cross-study semantic search. I pull all tagged participant quotes via the API, embed them using an open-source model, and then query them by meaning rather than keyword. So I can ask 'what did participants say about trust?' and surface relevant quotes even when they don't use the word 'trust'. That's not possible in the UI today. That search capability has become a selling point internally — stakeholders love being able to ask questions in plain language."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:03:55",
+        "text": "If that capability existed natively in the platform, would you use it?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:04:02",
+        "text": "Immediately and I'd stop maintaining my own scripts. The maintenance burden is real. Every time there's an API change I have to audit my scripts. A native semantic search over the full insight library would be the single highest-value feature I can imagine. It would also lower the floor for less technical researchers on my team who can't write Python."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:04:55",
+        "text": "What features are you underusing or haven't explored?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:05:02",
+        "text": "The recruiter integrations. I know they exist but I haven't had time to set them up. I'm still using my own participant panel built over five years of consulting work. I'd switch to the built-in panel if someone walked me through the quality controls. What's the screener pass rate? What's the no-show rate by segment? I need that data before I trust a new panel with client studies."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:06:00",
+        "text": "What would you change about the platform if you had a magic wand?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:06:07",
+        "text": "Semantic search natively — I said that already. Beyond that: a webhook system so I can trigger downstream actions when a study completes, like posting a Slack summary or updating a project tracker. And I'd love a way to annotate the AI-generated summaries directly, not just the raw transcript. Right now I export the summary, edit it in Google Docs, and then re-upload. That roundtrip is annoying."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:07:10",
+        "text": "Any final thoughts on the direction of the platform?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:07:17",
+        "text": "I think you're building the right thing but you're slightly ahead of where most of your users are. The AI features are genuinely good — the auto-tagging is probably eighty percent accurate and that's enough to be useful. But new users don't know how to prompt it for better results. A short guide on 'how to get the most from the AI features' would unlock a lot of latent value. Most people are leaving half the functionality on the table."
+      }
+    ]
+  },
+  {
+    "id": "t005",
+    "title": "Switching from Dovetail — Migration & Competitive Positioning",
+    "participant": {
+      "role": "Director of Customer Experience",
+      "company_size": "200-500 employees",
+      "industry": "Retail",
+      "tenure_months": 3
+    },
+    "conducted_by": "Sarah Chen",
+    "date": "2025-01-09",
+    "duration_minutes": 36,
+    "tags": ["competitive", "migration", "dovetail", "repository", "switching-cost"],
+    "turns": [
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:00:38",
+        "text": "You recently switched from Dovetail. What prompted that decision?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:00:46",
+        "text": "Two things. Dovetail is a great insight repository but it doesn't help you recruit participants or run sessions. We were using three separate tools — Dovetail for analysis, User Interviews for recruiting, and Zoom for sessions — and we spent more time moving data between them than we did actually doing research. We needed a platform that closed that loop."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:01:30",
+        "text": "How did you evaluate your options?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:01:37",
+        "text": "We shortlisted three platforms and ran a two-week pilot on each. Your platform won on the breadth of the workflow — recruit, run, analyze, share, all in one place. Maze was strong on unmoderated testing but weak on moderated. UserTesting was the opposite. You were the only one who didn't force us to compromise on one half of the research process."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:02:25",
+        "text": "What was the migration from Dovetail like?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:02:32",
+        "text": "Painful, honestly. We had two years of tagged insights in Dovetail. Your import tool supports CSV and PDF exports from Dovetail, which is good, but the tag taxonomy didn't transfer cleanly. We had a two-level hierarchy in Dovetail — themes and sub-themes — and your import flattened everything to one level. We spent three weeks manually rebuilding the hierarchy. That's not a dealbreaker but it's a cost we hadn't budgeted for."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:03:35",
+        "text": "How has the team adapted since the migration?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:03:42",
+        "text": "Better than I expected, honestly. The people who struggled most were the ones who'd built workflows around specific Dovetail features — particularly the canvas view for affinity mapping. Your equivalent is functional but it's not as fluid. Two researchers asked me whether we could keep Dovetail just for that one feature. I said no, because maintaining two platforms defeats the purpose. But it was a real ask."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:04:40",
+        "text": "What's been the biggest win since switching?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:04:47",
+        "text": "The recruit-to-insight cycle time. Before, getting from 'we need to understand customer X' to 'here's a synthesis report' took about three weeks because of all the coordination overhead. Now it's seven to ten days on average. That's a meaningful change for a CX team where product and marketing are asking us questions on short timelines. We can actually answer questions in the same sprint they're asked."
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:05:45",
+        "text": "What would make you a strong advocate for this platform?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:05:52",
+        "text": "Improve the affinity mapping canvas — that's the one missing piece my team keeps bringing up. And fix the hierarchical tag import. If someone is migrating from Dovetail or Aurelius, preserving tag hierarchy should work out of the box. Those two things would make the competitive story cleaner. Right now I recommend the platform with an asterisk: 'great if you're starting fresh, more work if you're migrating.'"
+      },
+      {
+        "speaker": "interviewer",
+        "timestamp": "00:06:50",
+        "text": "Is there anything about where you see the industry heading that affects how you think about this investment?"
+      },
+      {
+        "speaker": "participant",
+        "timestamp": "00:06:58",
+        "text": "AI is going to collapse the time it takes to get from interview to insight. I think in two years a researcher will run ten interviews and have a synthesis draft in an hour rather than a week. The platforms that will win are the ones that keep the human researcher in the loop for judgment while automating everything else. You're moving in that direction. But the manual steps that still exist — especially in migration and setup — feel out of place against that vision. The gap between your AI features and your operational UX is something I'd close fast."
+      }
+    ]
+  }
+]
